@@ -2,7 +2,7 @@
 
 六项实验任务均已完成。项目将实验三的[七篇文章](lab4-blog/src/data/posts.json)迁移到 Vue 3，保留 ID、slug、标题、正文、分类和发布日期。首页通过 Axios 读取[静态 JSON 接口](lab4-blog/public/api/posts.json)，无需启动数据库。
 
-[在线博客](https://builtbychance.github.io/lab4-blog/) · [源码](https://github.com/BuiltByChance/lab4-blog) · [实验报告](实验四-实验报告.md) · [十张截图](screenshots/) · [AI 使用声明](AI%20使用声明.md)
+[在线博客](https://builtbychance.github.io/lab4-blog/) · [GitHub 源码](https://github.com/BuiltByChance/lab4-blog) · [实验报告 PDF](实验四-实验报告.pdf) · [实验报告 Markdown](实验四-实验报告.md) · [十张截图](screenshots/) · [AI 使用声明](AI%20使用声明.md)
 
 ## 本地运行
 
@@ -54,6 +54,8 @@ pnpm dev
 ## GitHub Pages
 
 `main` 分支保存项目源码、报告、声明和截图。`gh-pages` 分支根目录存放 `lab4-blog/dist/` 的构建产物和 `.nojekyll`。可直接访问[文章接口](https://builtbychance.github.io/lab4-blog/api/posts.json)或[示例详情页](https://builtbychance.github.io/lab4-blog/#/posts/1700000000003)。
+
+[发布记录](https://github.com/BuiltByChance/lab4-blog/actions/runs/53038407777)显示部署成功。线上首页和接口均返回 HTTP 200。在独立浏览器中发布、点赞、评论并连续刷新两次后，文章顺序和互动数据保持一致。
 
 ## AI 辅助记录
 
